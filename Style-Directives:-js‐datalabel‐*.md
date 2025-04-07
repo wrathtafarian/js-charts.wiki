@@ -4,6 +4,10 @@ The `js-datalabel-*` style directives are used to customize the look of data lab
 
 When enabled, data labels are rendered in close proximity to the corresponding data point on a chart.
 
+The example pie chart below shows the data labels on a chart within the red rectangle.
+
+![image](https://github.com/user-attachments/assets/84fe4bc8-7ef7-4af6-908d-d0450fe96f71)
+
 The visibility of data labels on a chart is controlled by the `showlabels` chart attribute.
 
 ```
