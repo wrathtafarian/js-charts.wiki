@@ -109,7 +109,7 @@ Include an **unit of measure** when specifying the `height` attribute, e.g. **50
 The `height` attribute supports the **auto** keyword. When you set the `height` attribute to **auto**, the chart area will automatically:
 
  - Attempt to render itself in the **smallest** vertical space possible.
- - The **min-height** style directive will still be honored.
+ - The **min-height** style directive will still be honoured.
  - If possible, no vertical scrollbars will be incorporated.
 
 > 💡 ***Caution***: Using the **auto** keyword on the `height` attribute may vertically squash the chart.
@@ -420,7 +420,7 @@ The `showzeroline` attribute accepts the following options:
 
 ## 📈 showlines
 
-The `showlines` attribute allowss you to show or hide the lines on the chart.
+The `showlines` attribute allows you to show or hide the lines on the chart.
 
 > 💡 Only applies to the following charts:<br>- lollipop charts<br>- parallel coordinates plots<br>- line charts
 
@@ -500,9 +500,9 @@ Markers can further be customized by using the **js-marker-*** style directives.
  - **js-marker-width** - Set the width of the marker, e.g. **8px**.
  - **js-marker-height** - Set the height of the marker, e.g. **8px**.
  - **js-marker-border** - Set the border of the marker, e.g. **1px solid black** renders a solid black border around the marker, or **none** to render no border around the marker.
- - **js-marker-border-radius** - Set a border radius for the marker. This is most effective for **square** mrker types.
+ - **js-marker-border-radius** - Set a border radius for the marker. This is most effective for **square** marker types.
  - **js-marker-box-shadow** - Set the box-shadow effect around the marker, e.g. **3px 3px 5px #333333**.
- - **js-marker-opacity** - Set the opcity of the marker, e.g. **1.0** renderd the marker fully opaque, or **0.5** renders the marker 50% opaque.
+ - **js-marker-opacity** - Set the opacity of the marker, e.g. **1.0** rendered the marker fully opaque, or **0.5** renders the marker 50% opaque.
 
  ### Emojis
 
@@ -546,7 +546,7 @@ You can override the default tiling algorithm with one of the below options.
  - **landscape snake** - Favours containers that are more wide than tall. Renders input data as tall blocks on the chart.
  - **portrait quad** - Favours containers that are more tall than wide. Renders input data as blocks with a low aspect ratio on the chart.
  - **portrait pivot** - Favours containers that are more tall than wide. Renders input data as blocks with a low aspect ratio on the chart.
- - **portrait snke** - Favours containers that are more tall than wide. Renders input data as wide blocks on the chart.
+ - **portrait snake** - Favours containers that are more tall than wide. Renders input data as wide blocks on the chart.
 
 Refer to the [[🧩 Tiling Algorithm]] page for more details on the different tiling options.
 
