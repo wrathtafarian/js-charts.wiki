@@ -67,21 +67,20 @@ Every chart is customized (or styled) using one of the supported **style templat
 
 Box plots (or box-and-whisker plots) support the following style directives.
 
-[🖼️ js-canvas-*](../directives/Style%20Directive%20Canvas.md)
-[📊 js-chart-*](../directives/Style%20Directive%20Canvas.md)
-[🎨 js-color-*](../directives/Style%20Directive%20Color.md)
-[🖱️ js-control-button-*](../directives/Style%20Directive%20Control%20Button.md)
-[🏷️ js-datalabel-*](../directives/Style%20Directive%20Data%20Label.md)
-[🗂️ js- datatable-*](../directives/Style%20Directive%20Data%20Table.md)
-[🦶 js-footer-*](../directives/Style%20Directive%20Footer.md)
-#[️⃣ js-grid-line-*](../directives/Style%20Directive%20Grid%20Line.md)
-[📘 js-legend-*](../directives/Style%20Directive%20Legend.md)
-[🎮 js-options-menu-*](../directives/Style%20Directive%20Options%20Menu.md)
-[📏 js-scale-*](../directives/Style%20Directive%20Scale.md)
-[📄 js-title-*](../directives/Style%20Directive%20Title.md)
-[🧱 js-value-bar-*](../directives/Style%20Directive%20Value%20Bar.md)
-[🧱 js-value-line-*](../directives/Style%20Directive%20Value%20Line.md)
-[📈 js-zero-line-*](../directives/Style%20Directive%20Zero%20Line.md)
+[🖼️ js-canvas-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90canvas%E2%80%90*)
+ | [📊 js-chart-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90chart%E2%80%90*)
+ | [🎨 js-color-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90color%E2%80%90*)
+ | [🖱️ js-control-button-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90control%E2%80%90button%E2%80%90*)
+ | [🏷️ js-datalabel-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90datalabel%E2%80%90*)
+ | [🗂️ js-datatable-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90datatable%E2%80%90*)
+ | [🦶 js-footer-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90footer%E2%80%90*)
+ | #[️⃣ js-grid-line-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90grid%E2%80%90line%E2%80%90*)
+ | [📘 js-legend-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90legend%E2%80%90*)
+ | [🎮 js-options-menu-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90options%E2%80%90menu%E2%80%90*)
+ | [📏 js-scale-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90scale%E2%80%90*)
+ | [📄 js-title-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90title%E2%80%90*)
+ | [🧱 js-value-bar-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90value%E2%80%90bar%E2%80%90*)
+ | [➖ js-zero-line-*](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90zero%E2%80%90line%E2%80%90*)
 
 > 💡 See the [👀js-chart-examples](https://github.com/wrathtafarian/js-chart-examples) repo for many detailed examples of how to use the **style directives** to customize a chart.
 
