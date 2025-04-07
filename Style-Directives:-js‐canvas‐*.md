@@ -7,6 +7,10 @@ The `js-canvas-*` style directives are used to style the chart canvas. The canva
  - Legend container
  - Chart footer container
 
+The example pie chart below shows the chart canvas area within a red rectangle.
+
+![image](https://github.com/user-attachments/assets/37d1f9ca-6744-4ef4-9a85-03330baae807)
+
 ## 📚 Table of Contents
 
  - [📦 js-canvas-box-shadow](#-js-canvas-box-shadow)
