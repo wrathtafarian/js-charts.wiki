@@ -2,6 +2,10 @@
 
 The `js-bin-*` style directives are used to customize the bins on a ***histogram***.
 
+The example below shows a histogram chart with a bin size of 1.
+
+![image](https://github.com/user-attachments/assets/adf601f3-f86c-470e-a00d-dace65a85274)
+
 ## 📚 Table of Contents
 
  - [🗑️ js-bin-size](#️-js-bin-size)
