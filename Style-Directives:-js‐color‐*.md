@@ -2,6 +2,10 @@
 
 The `js-color-*` style directives are used to set the colors that are available to use on a chart.
 
+The example pie chart below shows the colors that are used by the default styling template.
+
+![image](https://github.com/user-attachments/assets/94706c90-4dae-4392-8028-606f1ee3f756)
+
 ## 📚 Table of Contents
 
  - [🎨 js-color-palette](#-js-color-palette)
