@@ -22,6 +22,15 @@ Welcome to the official wiki for the **js-charts** project! This space contains 
 - 🧪 [[Testing & Debugging]]  
   Learn how to test, troubleshoot, and debug issues.
 
+- 🗂️ [[Chart Types]]  
+  See all of the different charts supported by **js-charts**.
+
+- ⚙️ [[Chart Attributes]]  
+  Discover the different ways that you can control your chart.
+
+- ⚙️ [[Style Directives]]  
+  Learn how to customize the look of your chart.
+
 ---
 
 ## 💬 Community & Support
