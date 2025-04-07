@@ -8,6 +8,10 @@
    - **Stacked Bar Chart** compares both the total value and the breakdown of categories.
    - **100% Stacked Bar Chart** focuses on the percentage contribution of each sub-category, normalizing each bar to 100%.
 
+## 100% Stacked Bar Chart
+
+![image](https://github.com/user-attachments/assets/9ddabb9e-0f25-4ff3-ad31-c6c4e534d103)
+
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/bar%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **bar charts**.
 
 ## ⚙️ Chart Attributes
