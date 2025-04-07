@@ -172,7 +172,7 @@ An **Open-High-Low-Close** (**OHLC**) chart is a type of financial chart used to
 
 These values are represented by vertical bars with short horizontal ticks—one on the left indicating the open price and one on the right showing the close price.
 
-💡 Refer to the [💲 Open-High-Low-Close Charts](Chart-Types-Open-High-Low-Close-Charts) page for detailed information about **stock charts**.
+💡 Refer to the [💲 Open-High-Low-Close Charts](Chart-Types-Open‐High‐Low‐Close-Charts) page for detailed information about **stock charts**.
 
 ## 🌲 Treemaps
 
