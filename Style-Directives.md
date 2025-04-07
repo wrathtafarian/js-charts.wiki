@@ -34,7 +34,7 @@ A chart is constructed in the following order:
 
 The `js-bin-*` style directives are used to customize the bins on a ***histogram***.
 
-💡 Refer to the [🗑️ js-bin-* Style Directives](../wiki/directives/Style%20Directive%20Bin.md) page for detailed information about the `js-bin-*` style directives.
+💡 Refer to the [🗑️ js-bin-* Style Directives](Style-Directives:-js‐bin‐*) page for detailed information about the `js-bin-*` style directives.
 
 ## 🖼️ js-canvas-*
 
@@ -45,7 +45,7 @@ The `js-canvas-*` style directives are used to style the chart canvas. The canva
  - Legend container
  - Chart footer container
 
-💡 Refer to the [🖼️ js-canvas-* Style Directives](../wiki/directives/Style%20Directive%20Canvas.md) page for detailed information about the `js-canvas-*` style directives.
+💡 Refer to the [🖼️ js-canvas-* Style Directives](Style-Directives:-js‐canvas‐*) page for detailed information about the `js-canvas-*` style directives.
 
 ## 📊 js-chart-*
 
@@ -60,7 +60,7 @@ The `js-chart-*` style directives are used to apply the default style elements a
  - Border radius
  - Box shadow
 
-💡 Refer to the [📊 js-chart-* Style Directives](../wiki/directives/Style%20Directive%20Chart.md) page for detailed information about the `js-chart-*` style directives.
+💡 Refer to the [📊 js-chart-* Style Directives](Style-Directives:-js‐chart‐*) page for detailed information about the `js-chart-*` style directives.
 
 ## 🎨 js-color-*
 
@@ -73,7 +73,7 @@ The `js-color-*` style directives also controls the **color positions** required
  - Diverging sequential
  - Diverging continuous
 
-💡 Refer to the [🎨 js-color-* Style Directives](../wiki/directives/Style%20Directive%20Color.md) page for detailed information about the `js-color-*` style directives.
+💡 Refer to the [🎨 js-color-* Style Directives](Style-Directives:-js‐color‐*) page for detailed information about the `js-color-*` style directives.
 
 ## 🖱️ js-control-button-*
 
@@ -84,7 +84,7 @@ The control buttons allows the end-user to:
  - 🖨️ Send the chart to the printer.
  - 🎮 Open the options menu.
 
-💡 Refer to the [🖱️ js-control-button-* Style Directives](../wiki/directives/Style%20Directive%20Control%20Button.md) page for detailed information about the `js-control-button-*` style directives.
+💡 Refer to the [🖱️ js-control-button-* Style Directives](Style-Directives:-js‐control-button‐*) page for detailed information about the `js-control-button-*` style directives.
 
 ## 🏷️ js-datalabel-*
 
@@ -92,7 +92,7 @@ The `js-datalabel-*` style directives are used to customize the look of data lab
 
 When enabled, data labels are rendered in close proximity to the corresponding data point on a chart.
 
-💡 Refer to the [🏷️ js-datalabel-* Style Directives](../wiki/directives/Style%20Directive%20Data%20Label.md) page for detailed information about the `js-datalabel-*` style directives.
+💡 Refer to the [🏷️ js-datalabel-* Style Directives](Style-Directives:-js‐datalabel‐*) page for detailed information about the `js-datalabel-*` style directives.
 
 ## 🗂️ js-datatable-*
 
@@ -100,7 +100,7 @@ The `js-datatable-*` style directives are used to customize the look of a chart'
 
 The data table on a chart contains the raw data that is visualised in the chart.
 
-💡 Refer to the [🗂️ js-datatable-* Style Directives](../wiki/directives/Style%20Directive%20Data%20Table.md) page for detailed information about the `js-datatable-*` style directives.
+💡 Refer to the [🗂️ js-datatable-* Style Directives](Style-Directives:-js‐datatable‐*) page for detailed information about the `js-datatable-*` style directives.
 
 ## 🦶 js-footer-*
 
@@ -114,7 +114,7 @@ By default, a chart's footer area is rendered **15px** tall. To change this, edi
 
 The footer text will be truncated if the text cannot fit into the available space. If the footer text is truncated, an ellipsis (…) will be added to the end of the truncated footer text.
 
-💡 Refer to the [🦶 js-footer-* Style Directives](../wiki/directives/Style%20Directive%20Footer.md) page for detailed information about the `js-footer-*` style directives.
+💡 Refer to the [🦶 js-footer-* Style Directives](Style-Directives:-js‐footer‐*) page for detailed information about the `js-footer-*` style directives.
 
 ## #️⃣ js-grid-line-*
 
@@ -131,7 +131,7 @@ Gridlines are included in certain charts to make it easier for viewers to interp
 
 **Lighter gridlines** are often preferred to avoid overwhelming the visualization.
 
-💡 Refer to the [#️⃣ js-grid-line-* Style Directives](../wiki/directives/Style%20Directive%20Grid%20Line.md) page for detailed information about the `js-grid-line-*` style directives.
+💡 Refer to the [#️⃣ js-grid-line-* Style Directives](Style-Directives:-js‐grid-line‐*) page for detailed information about the `js-grid-line-*` style directives.
 
 ## 📘 js-legend-*
 
@@ -150,7 +150,7 @@ The legend on a chart serves as a key that helps users interpret the data by exp
 
 You should consider including a legend on a chart when the chart includes multiple categories, series, or data groups, or when colors, patterns, or markers are not self-explanatory. Legends can also help clarify the chart when direct labelling on the chart would clutter the visualization.
 
-💡 Refer to the [📘 js-legend-* Style Directives](../wiki/directives/Style%20Directive%20Legend.md) page for detailed information about the `js-legend-*` style directives.
+💡 Refer to the [📘 js-legend-* Style Directives](Style-Directives:-js‐legend‐*) page for detailed information about the `js-legend-*` style directives.
 
 ## 📍 js-marker-*
 
@@ -166,7 +166,7 @@ Markers are visual symbols (like dots, squares, or triangles) placed on a chart 
 
 Scatter charts can use different ***emojis*** as markers to visualize data points on a chart.
 
-💡 Refer to the [📍 js-marker-* Style Directives](../wiki/directives/Style%20Directive%20Marker.md) page for detailed information about the `js-marker-*` style directives.
+💡 Refer to the [📍 js-marker-* Style Directives](Style-Directives:-js‐marker‐*) page for detailed information about the `js-marker-*` style directives.
 
 ## ❓ js-not-defined-*
 
@@ -174,7 +174,7 @@ The `js-not-defined-*` style directives allow you to control how values are visu
 
 > 💡 The `js-not-defined-*` style directives only change the block or cell background color and foreground color. Any labels that are applied to the cell are still styled using the `js-datalabel-*` style directives.
 
-💡 Refer to the [❓ js-not-defined-* Style Directives](../wiki/directives/Style%20Directive%20Not%20Defined.md) page for detailed information about the `js-not-defined-*` style directives.
+💡 Refer to the [❓ js-not-defined-* Style Directives](Style-Directives:-js‐not-defined‐*) page for detailed information about the `js-not-defined-*` style directives.
 
 ## 🎮 js-options-menu-*
 
@@ -186,19 +186,19 @@ The options menu is divided into the following area:
  - Options menu title area
  - Options menu general area
 
-💡 Refer to the [🎮 js-options-menu-* Style Directives](../wiki/directives/Style%20Directive%20Options%20Menu.md) page for detailed information about the `js-options-menu-*` style directives.
+💡 Refer to the [🎮 js-options-menu-* Style Directives](Style-Directives:-js‐options-menu‐*) page for detailed information about the `js-options-menu-*` style directives.
 
 ## 📏 js-scale-*
 
 The `js-scale-*` style directives are used to customize a chart's scale and scale labels.
 
-💡 Refer to the [📏 js-scale-* Style Directives](../wiki/directives/Style%20Directive%20Scale.md) page for detailed information about the `js-scale-*` style directives.
+💡 Refer to the [📏 js-scale-* Style Directives](Style-Directives:-js‐scale‐*) page for detailed information about the `js-scale-*` style directives.
 
 ## 📄 js-title-*
 
 The `js-title-*` style directives let you customize the look of a chart's title area.
 
-💡 Refer to the [📄 js-title-* Style Directives](../wiki/directives/Style%20Directive%20Title.md) page for detailed information about the `js-title-*` style directives.
+💡 Refer to the [📄 js-title-* Style Directives](Style-Directives:-js‐title‐*) page for detailed information about the `js-title-*` style directives.
 
 ## 🧱 js-value-bar-*
 
@@ -206,7 +206,7 @@ The `js-value-bar-*` style directives let you customize the look of a chart's va
 
 Value bar elements refer to block-shaped elements that represent data or data points on a chart.
 
-💡 Refer to the [🧱 js-value-bar-* Style Directives](../wiki/directives/Style%20Directive%20Value%20Bar.md) page for detailed information about the `js-value-bar-*` style directives.
+💡 Refer to the [🧱 js-value-bar-* Style Directives](Style-Directives:-js‐value-bar‐*) page for detailed information about the `js-value-bar-*` style directives.
 
 ## 📈 js-value-line-*
 
@@ -214,10 +214,10 @@ The `js-value-line-*` style directives let you customize the look of a chart's v
 
 Value line elements usually refer to line-shaped elements that represent data or data points on a chart.
 
-💡 Refer to the [📈 js-value-line-* Style Directives](../wiki/directives/Style%20Directive%20Value%20Line.md) page for detailed information about the `js-value-line-*` style directives.
+💡 Refer to the [📈 js-value-line-* Style Directives](Style-Directives:-js‐value-line‐*) page for detailed information about the `js-value-line-*` style directives.
 
 ## ➖ js-zero-line-*
 
 The `js-zero-line-*` style directives let you customize the look of a chart's zero axis lines.
 
-💡 Refer to the [➖ js-zero-line-* Style Directives](../wiki/directives/Style%20Directive%20Zero%20Line.md) page for detailed information about the `js-zero-line-*` style directives.
+💡 Refer to the [➖ js-zero-line-* Style Directives](Style-Directives:-js‐zero-line‐*) page for detailed information about the `js-zero-line-*` style directives.
