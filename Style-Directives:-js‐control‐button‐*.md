@@ -7,6 +7,10 @@ The control buttons allows the end-user to:
  - 🖨️ Send the chart to the printer.
  - 🎮 Open the options menu.
 
+The example pie chart below shows the control button area on a chart within the red rectangle.
+
+![image](https://github.com/user-attachments/assets/e07733a3-b3da-47be-9b30-fab46702cd19)
+
 > 💡 The visibility of the control buttons on a chart can be controlled using the `showcontrols` chart attribute. Refer to the [[Chart Attributes]] page for detailed information about the `showcontrols` chart attribute.
 
 ## 📚 Table of Contents
