@@ -2,7 +2,8 @@
 
 **Chart attributes** define the chart type, as well as how a chart will behave.
 
-### 📚 Table of Contents
+## 📚 Table of Contents
+
 [🧱 class](#-class)
  | [🗂️ type](#-type)
  | [🕒 version](#-version)
@@ -38,6 +39,10 @@
  | [🔵 markertype](#-markertype)
  | [🧩 showalg](#-showalg)
  | [📲 showwidget](#-showwidget)
+
+## Examples
+
+[Basic example - Pie chart](#basic-example---pie-chart)
 
 ---
 
@@ -563,3 +568,29 @@ The following elements are removed if the chart is being rendered as a widget:
 It may also be a good idea to set the **showlabels** attribute to **off** when rendering a **widget**.
 
 > 💡 You can use the following style directives to reduce the size and weight of the font used on the **data labels**.<br>- js-datalabel-font-size<br>- js-datalabel-font-weight
+
+## Examples
+
+### Basic example - Pie chart
+
+The example below creates a pie chart visualizing the **sales revenue** generated from different departments.
+
+```
+<div class="js-chart" type="pie" title="Sales Revenue">
+    <div class="js-labels">Furniture, Groceries, Electronics, Toys, Clothing</div>
+    <div class="js-values" title="2022">758, 451, 251, 120, 80</div>
+</div>
+```
+
+You will notice the use of the following **chart attributes**.
+
+ - The `class` attribute must always be set to the class name `js-charts`. This triggers the chart engine to treat the HTML container as a chart.
+ - The `type` attribute is set to the chart type of `pie`. This will alert the chart engine to render a **pie chart**.
+ - The *optionl* `title` attribute sets a *text title* that will appear at the top of the chart container.
+
+The chart will automatically apply the following default chart attributes.
+
+ - The chart will be rendered with the default `width` of **600px** and default `height` of **400px**.
+ - The legend will be visible and rendered on the side of the chart.
+ - The control buttons (that allow printing the chart and opening the options menu) are both visible.
+ - The chart style is customized with the default [[Style Templates]].
