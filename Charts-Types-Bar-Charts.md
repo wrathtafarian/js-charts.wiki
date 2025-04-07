@@ -14,7 +14,7 @@
 
 Bar charts accept the following chart attributes.
 
-[🧱 class](../Chart%20Attributes.md#-class)
+[🧱 class](Chart-Attributes#-class)
 [🗂️ type](../Chart%20Attributes.md#-type)
 [🕒 version](../Chart%20Attributes.md#-version)
 [📋 template](../Chart%20Attributes.md#-template)
