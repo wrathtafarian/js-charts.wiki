@@ -34,7 +34,7 @@ A chart is constructed in the following order:
 
 The `js-bin-*` style directives are used to customize the bins on a ***histogram***.
 
-💡 Refer to the [🗑️ js-bin-* Style Directives](Style-Directives:-js‐bin‐*) page for detailed information about the `js-bin-*` style directives.
+💡 Refer to the [js-bin-* Style Directives](https://github.com/wrathtafarian/js-charts/wiki/Style-Directives:-js%E2%80%90bin%E2%80%90*) page for detailed information about the `js-bin-*` style directives.
 
 ## 🖼️ js-canvas-*
 
