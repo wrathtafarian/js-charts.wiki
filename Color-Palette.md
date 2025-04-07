@@ -10,6 +10,8 @@ Color palettes used on visualizations like charts can be divided into three main
 
 > 💡 Different, not more or less.
 
+![image](https://github.com/user-attachments/assets/39f1649e-1751-457e-8eab-32175c10f659)
+
 A **qualitative color palette** is used to represent **categorical data** - where each color represents a distinct category or group without implying any order or magnitude.
 
  - Colors are visually distinct from each other.
@@ -35,6 +37,8 @@ This is the **default palette type**, so there is no need to set the **type** at
 
 > 💡 More means darker (or lighter) — follow the flow.
 
+![image](https://github.com/user-attachments/assets/15b2d385-afb2-471e-a716-d176a3915aee)
+
 A **sequential color palette** is used to represent **ordered or numerical data**, where colors show a progression, e.g. from low to high values.
 
  - Typically goes from **light to dark** or **one hue to another**.
@@ -49,6 +53,8 @@ Sequential palettes can be defined as either **continuous** or **discrete** pale
 
 > 💡 Two directions from a center — contrast matters.
 
+![image](https://github.com/user-attachments/assets/f5786d5a-9e9c-4557-8495-e6796f9f5135)
+
 A **diverging color palette** is used to show data that has a **meaningful midpoint**, with two contrasting color ramps extending in opposite directions.
 
  - Highlights **deviation from a central value** (e.g., zero, average, neutral).
@@ -60,6 +66,8 @@ A **diverging color palette** is used to show data that has a **meaningful midpo
 ## 🟦 Discrete vs. 🌈 Continuous
 
 ### 🟦 Discrete Color Palette
+
+![image](https://github.com/user-attachments/assets/0e8fbf57-df6a-4d6b-8a5a-42b6834ed493)
 
 A **discrete palette** (also called categorical) uses a fixed set of distinct colors, with each color representing a separate category or range. Colors don’t blend in a discrete palette, each value belongs to a specific color.
 
@@ -103,6 +111,8 @@ Another example demonstrates a **sequential discrete** palette that only uses tw
 This demonstrates the fact that the first value is **exclusive** of the position value, while the second is **inclusive** of the position value.
 
 ### 🌈 Continuous Color Palette
+
+![image](https://github.com/user-attachments/assets/61f7ab98-1364-4dd2-b7a1-b8fc9858fcf7)
 
 A **continuous palette** uses a **smooth gradient** of colors to represent a **full range of numeric values**. A sequential continues platte is used for **continuous, numerical data** and colors blend **gradually with no hard edges**.
 
