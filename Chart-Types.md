@@ -161,6 +161,9 @@ A **span chart** is a type of visualization used to display the duration or rang
 
 A **candlestick chart** is a financial visualization tool used to represent price movements of an asset over a specific period. Each candlestick displays four key values: the opening price, closing price, highest price, and lowest price during that time frame. The body of the candlestick shows the difference between the opening and closing prices, while the thin lines (wicks or shadows) extend to the high and low prices. If the closing price is higher than the opening price, the candlestick is typically colored green or white, indicating a price increase; if the closing price is lower, it is usually red or black, signifying a decline.
 
+💡 Refer to the [💲 Candlestick Charts](Chart-Types-Candlestick-Charts) page for detailed information about **stock charts**.
+
+
 An **Open-High-Low-Close** (**OHLC**) chart is a type of financial chart used to visualize price movements of assets, such as stocks or commodities, over a specific period. Each data point consists of four key values:
  - open price (where the price started),
  - high price (the highest value reached),
@@ -169,7 +172,7 @@ An **Open-High-Low-Close** (**OHLC**) chart is a type of financial chart used to
 
 These values are represented by vertical bars with short horizontal ticks—one on the left indicating the open price and one on the right showing the close price.
 
-💡 Refer to the [💲 Stock Charts](Chart-Types-Open-High-Low-Close-Charts) page for detailed information about **stock charts**.
+💡 Refer to the [💲 Open-High-Low-Close Charts](Chart-Types-Open-High-Low-Close-Charts) page for detailed information about **stock charts**.
 
 ## 🌲 Treemaps
 
