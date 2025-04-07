@@ -18,7 +18,7 @@ Welcome to the **Project Architecture** page for **js-charts**. This document pr
     - [🛠️ Customization](#️-customization)
     - [🗂️ Input Data](#️-input-data)
 - [🔄 Chart Initialization](#-chart-initialization)
-- [🧰 Manually Initalize a Chart](#-manually-initalize-a-chart)
+- [🧰 Manually Initialize a Chart](#-manually-initialize-a-chart)
 - [🧮 Chart Variables](#-chart-variables)
 - [🧩 Configuration Constants](#-configuration-constants)
 - [🔍 Additional Resources](#-additional-resources)
@@ -170,14 +170,14 @@ If one or more containers are found in the DOM with the `class` attribute set to
 Each chart container that is initialized will be used as the parent container for the chart that is being rendered. This means that any styling that is applied to the parent container will be inherited by the child containers.
 
 
-## 🧰 Manually Initalize a Chart
+## 🧰 Manually Initialize a Chart
 
-The default behaviour is to initialize all chart containers found in the page DOM. One or more charts can be manually initalized on a page by calling the `initChart()` function. If no parameters are passed to the function, all chart containers on the page will be initalized.
+The default behaviour is to initialize all chart containers found in the page DOM. One or more charts can be manually initialized on a page by calling the `initChart()` function. If no parameters are passed to the function, all chart containers on the page will be initialized.
 
 The `initChart` function accepts the following ***optional*** parameters to limit which chart containers will be initialized.
 
 - **chart_index** - When defined, only the chart matching this index on the page will be initialized. 💡 Note: Indexing of charts start at 0. This means the first chart is assigned index 0, the second is assigned index 1, and so on.
-- **chart_id** - When defined, only chart containers with the CSS ***id*** attribute that matches this parameter will be initalized.
+- **chart_id** - When defined, only chart containers with the CSS ***id*** attribute that matches this parameter will be initialized.
 - **series_index** - When defined, and only when the chart type supports **multi-series data sets**, will this limit the data set that will be visualised on the chart.
 - **open_options_menu** - When defined, the options menu will automatically be opened after the chart in initialized.
 
