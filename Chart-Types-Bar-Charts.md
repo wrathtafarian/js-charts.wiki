@@ -8,6 +8,10 @@
    - **Stacked Bar Chart** compares both the total value and the breakdown of categories.
    - **100% Stacked Bar Chart** focuses on the percentage contribution of each sub-category, normalizing each bar to 100%.
 
+## Stacked Bar Chart
+
+![image](https://github.com/user-attachments/assets/36147c95-5ce2-441a-bf66-2604b6b8268d)
+
 ## 100% Stacked Bar Chart
 
 ![image](https://github.com/user-attachments/assets/9ddabb9e-0f25-4ff3-ad31-c6c4e534d103)
