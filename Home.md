@@ -22,12 +22,6 @@ Welcome to the official wiki for the **js-charts** project! This space contains 
 - 🧪 [[Testing & Debugging]]  
   Learn how to test, troubleshoot, and debug issues.
 
-- 🛡️ [[Security Considerations]]  
-  Tips and best practices for securing your deployment.
-
-- 🧰 [[Configuration Options]]  
-  Customize the project to fit your environment and use case.
-
 ---
 
 ## 💬 Community & Support
