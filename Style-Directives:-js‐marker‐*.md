@@ -4,6 +4,10 @@
 
 The `js-marker-*` style directives are used to customize the look of markers on a chart.
 
+The example pie chart below shows the chart markers on a chart within the red rectangle.
+
+![image](https://github.com/user-attachments/assets/a13b8616-f1bc-40aa-988c-735778568497)
+
 Markers are visual symbols (like dots, squares, or triangles) placed on a chart to represent individual data points. Markers are used to:
 
  - **Highlight specific data points** – each marker on a chart shows the exact value at that position.
