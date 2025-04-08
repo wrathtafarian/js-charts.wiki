@@ -20,6 +20,10 @@ Heatmaps are particularly useful for spotting outliers, trends, and clusters in 
 
 ![image](https://github.com/user-attachments/assets/118c831a-ac76-4714-a488-042d4c495a4b)
 
+## Example Heatmap - Qualitative Color Palette
+
+![image](https://github.com/user-attachments/assets/4ca692f4-6f08-4c2f-a87b-85a0f8716c4d)
+
 ## ⚙️ Chart Attributes
 
 Heatmaps accept the following chart attributes.
