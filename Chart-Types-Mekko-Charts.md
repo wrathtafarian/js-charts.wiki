@@ -15,6 +15,18 @@ A **Marimekko chart**, (or **Mekko chart**), is a type of data visualization tha
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/mekko%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **mekko charts**.
 
+## Example Mekko Chart - `default` Style Template
+
+![image](https://github.com/user-attachments/assets/eea2a682-4480-47f8-aba2-e38d187521c7)
+
+## Example Mekko Chart - `default` Style Template
+
+![image](https://github.com/user-attachments/assets/83e56c7a-742c-4d11-bdb3-7dfb363e3408)
+
+## Example Mekko Chart - `darkweb` Style Template
+
+![image](https://github.com/user-attachments/assets/8f9523df-3cf7-4326-9987-172788bc288e)
+
 ## ⚙️ Chart Attributes
 
 Mekko charts accept the following chart attributes.
