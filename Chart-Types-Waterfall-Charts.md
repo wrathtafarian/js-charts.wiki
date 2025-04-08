@@ -11,6 +11,18 @@ Unlike traditional bar charts, waterfall charts highlight incremental changes ra
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/waterfall%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **waterfall charts**.
 
+## Example Waterfall Chart
+
+![image](https://github.com/user-attachments/assets/a7124bfc-bd47-4279-858e-4a1fe6b3b605)
+
+## Example Waterfall Chart
+
+![image](https://github.com/user-attachments/assets/a89719d8-2ebb-4417-ae12-cfc4c7322a26)
+
+## Example Waterfall Chart
+
+![image](https://github.com/user-attachments/assets/d834bd53-72cb-41cb-b2bc-42d0343d65f7)
+
 ## ⚙️ Chart Attributes
 
 Waterfall charts accept the following chart attributes.
