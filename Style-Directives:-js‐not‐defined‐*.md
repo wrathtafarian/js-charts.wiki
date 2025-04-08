@@ -2,6 +2,10 @@
 
 The `js-not-defined-*` style directives allow you to control how values are visualized that are *not defined* or *missing* from a chart's data set.
 
+The example heatmap below shows “missing” or “not defined” values in red rectangles.
+
+![image](https://github.com/user-attachments/assets/fdc12243-99fe-442e-a389-4ae69ac51cd8)
+
 > 💡 The `js-not-defined-*` style directives only change the block or cell background color and foreground color. Any labels that are applied to the cell are still styled using the `js-datalabel-*` style directives.
 
 ## 📚 Table of Contents
