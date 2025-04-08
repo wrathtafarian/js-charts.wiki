@@ -4,6 +4,10 @@ The `js-value-line-*` style directives let you customize the look of a chart's v
 
 Value line elements usually refer to line-shaped elements that represent data or data points on a chart.
 
+The example line chart below shows the first set of value line elements on the chart within the red rectangle.
+
+![image](https://github.com/user-attachments/assets/ec932335-7744-4a7d-b3cc-b7e6d1b23ab7)
+
 You can hide line elements on a chart using the `showlines` chart attribute.
 
 ```
