@@ -8,6 +8,10 @@ The options menu is divided into the following area:
  - [Options menu title area](#options-menu-title-area)
  - [Options menu general area](#options-menu-general-area)
 
+The example below shows the chart options menu.
+
+![image](https://github.com/user-attachments/assets/65ae39ab-d27d-40fe-9b17-89d5bffd4395)
+
 ## 📚 Table of Contents
  - [Options Menu Title Area](#options-menu-title-area)
    - [🔤 js-options-menu-title-font-family](#-js-options-menu-title-font-family)
