@@ -15,6 +15,14 @@ OHLC charts are widely used in technical analysis to identify market trends, vol
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/ohlc%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **OHLC charts**.
 
+## Example - Open-High-Low-Close (OHLC) Chart
+
+![image](https://github.com/user-attachments/assets/eb3a458e-0751-409e-9b62-2c308a17607e)
+
+## Example - Open-High-Low-Close (OHLC) Chart
+
+![image](https://github.com/user-attachments/assets/2d267f0b-22e6-474a-b7be-f8f0d263e5d4)
+
 ## ⚙️ Chart Attributes
 
 OHLC charts accept the following chart attributes.
