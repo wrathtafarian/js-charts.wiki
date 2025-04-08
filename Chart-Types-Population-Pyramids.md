@@ -8,6 +8,22 @@ Population pyramids are useful for understanding population structure and predic
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/population%20pyramids.md) repo for many detailed examples of how to use and customize (style) different types of **population pyramids**.
 
+## Example Population Pyramid
+
+![image](https://github.com/user-attachments/assets/4b10e142-cf8d-42a0-827d-e34e7b851a31)
+
+## Example Population Pyramid
+
+![image](https://github.com/user-attachments/assets/cb2b1ee3-c978-43db-b58f-60be40ae042b)
+
+## Example Population Pyramid
+
+![image](https://github.com/user-attachments/assets/7c0f0483-64d0-4ccd-b6de-e7f579ec524b)
+
+## Example Population Pyramid
+
+![image](https://github.com/user-attachments/assets/31c7c7b7-c300-47ee-b020-d51c4a86234c)
+
 ## ⚙️ Chart Attributes
 
 Population pyramids accept the following chart attributes.
