@@ -8,6 +8,14 @@ Candlestick charts are widely used in technical analysis to identify market tren
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/candlestick%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **candlestick charts**.
 
+## Example Candlestick Chart - `default` Style Template
+
+![image](https://github.com/user-attachments/assets/e24a6690-44b1-4cdf-9bed-d1521af2df45)
+
+## Example Candlestick Chart - `darkweb` Style Template
+
+![image](https://github.com/user-attachments/assets/e2f31e6e-c793-4252-ab2b-cb9b4eabc7ff)
+
 ## ⚙️ Chart Attributes
 
 Candlestick charts accept the following chart attributes.
