@@ -11,6 +11,18 @@ A **column chart** is a type of bar chart that displays data using vertical bars
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/column%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **column charts**.
 
+## Example Column Chart - `default` Style Template with Customization
+
+![image](https://github.com/user-attachments/assets/6e1fa181-6a2f-4cdb-bc1e-931801d969e2)
+
+## Example Column Chart - `default` Style Template
+
+![image](https://github.com/user-attachments/assets/41c4f44e-e104-47d9-a89a-d299c0911291)
+
+## Example Column Chart - `darkweb` Style Template with Customization
+
+![image](https://github.com/user-attachments/assets/011ab80c-b9ca-4302-9bd0-4023058a5c4d)
+
 ## ⚙️ Chart Attributes
 
 Column charts accept the following chart attributes.
