@@ -4,6 +4,19 @@ The `js-value-bar-*` style directives let you customize the look of a chart's va
 
 Value bar elements refer to block-shaped elements that represent data or data points on a chart.
 
+An example bar chart showing a value bar element in a red rectangle.
+
+![js-value-bar-* element](https://github.com/user-attachments/assets/2fb16c73-325b-4d23-89be-2325cade95c2)
+
+An example box-and-whisker chart showing a value bar element in a red rectangle.
+
+![js-value-bar-* element](https://github.com/user-attachments/assets/6cd4b2be-f6dc-4e3a-848b-24593a896b5c)
+
+An example candlestick chart showing value bar elements inside the red rectangles.
+
+![js-value-bar-* element](https://github.com/user-attachments/assets/116c3429-d168-4825-a223-9053dcfb1f21)
+
+
 ## 📚 Table of Contents
 
  - [🔲 js-value-bar-border](#-js-value-bar-border)
