@@ -8,6 +8,18 @@ Heatmaps are particularly useful for spotting outliers, trends, and clusters in 
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/heatmaps.md) repo for many detailed examples of how to use and customize (style) different types of **heatmaps**.
 
+## Example Heatmap - Sequential Continuous Color Palette
+
+![image](https://github.com/user-attachments/assets/d5c3c8e4-48f6-4e3e-ad10-58dba1a7636f)
+
+## Example Heatmap - Sequential Discrete Color Palette
+
+![image](https://github.com/user-attachments/assets/4b20caf2-f051-4db6-bee9-218f5c6e2a13)
+
+## Example Heatmap - Sequential Continuous Color Palette
+
+![image](https://github.com/user-attachments/assets/118c831a-ac76-4714-a488-042d4c495a4b)
+
 ## ⚙️ Chart Attributes
 
 Heatmaps accept the following chart attributes.
