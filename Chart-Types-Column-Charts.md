@@ -13,7 +13,7 @@ A **column chart** is a type of bar chart that displays data using vertical bars
 
 ## Example Column Chart - `default` Style Template with Customization
 
-![image](https://github.com/user-attachments/assets/6e1fa181-6a2f-4cdb-bc1e-931801d969e2)
+![image](https://github.com/user-attachments/assets/94fc2a81-f7bd-4b90-a4f2-5b7d61d43a02)
 
 ## Example Column Chart - `default` Style Template
 
