@@ -2,6 +2,10 @@
 
 The `js-title-*` style directives let you customize the look of a chart's title area.
 
+The example pie chart below shows the chart title area within a red rectangle.
+
+![image](https://github.com/user-attachments/assets/96b1caad-3059-4aac-9d9c-0c8c2a5debe0)
+
 ## 📚 Table of Contents
  - [🔤 js-title-font-family](#-js-title-font-family)
  - [🅰️ js-title-font-size](#🅰️-js-title-font-size)
