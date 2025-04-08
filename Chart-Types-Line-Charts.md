@@ -12,6 +12,18 @@ Line charts are commonly used in various fields, such as finance, economics, and
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/line%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **line charts**.
 
+## Example Line Chart - `default` Style Template
+
+![image](https://github.com/user-attachments/assets/9aa79715-6bac-4ac9-908a-5b42f99ab234)
+
+## Example Line Chart - `default` Style Template
+
+![image](https://github.com/user-attachments/assets/c4b36928-0d33-4180-a50e-0885ce03389f)
+
+## Example Line Chart - `darkweb` Style Template
+
+![image](https://github.com/user-attachments/assets/1bcc5a69-b6cc-4074-9c54-bafcb35e460d)
+
 ## ⚙️ Chart Attributes
 
 Line charts accept the following chart attributes.
