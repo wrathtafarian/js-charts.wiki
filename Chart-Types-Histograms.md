@@ -8,6 +8,14 @@ Histograms are particularly effective for visualizing large datasets, as they pr
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/histograms.md) repo for many detailed examples of how to use and customize (style) different types of **histograms**.
 
+## Example Histogram - `darkweb` Style Template
+
+![image](https://github.com/user-attachments/assets/1ecb50a7-a0c9-4ef2-bc06-67732ac05985)
+
+## Example Histogram - `default` Style Template
+
+![image](https://github.com/user-attachments/assets/f210f7a3-5330-4bf4-9c49-399482cef61c)
+
 ## ⚙️ Chart Attributes
 
 Histograms accept the following chart attributes.
