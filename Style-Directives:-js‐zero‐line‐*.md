@@ -2,6 +2,10 @@
 
 The `js-zero-line-*` style directives let you customize the look of a chart's zero axis lines.
 
+The example waterfall chart below shows an axis line / zero line within a red rectangle.
+
+![image](https://github.com/user-attachments/assets/ea7e532c-a200-4be0-826f-8fe38c802411)
+
 ## 📚 Table of Contents
  - [🎨 js-zero-line-color](#-js-zero-line-color)
  - [➖ js-zero-line-thickness](#-js-zero-line-thickness)
