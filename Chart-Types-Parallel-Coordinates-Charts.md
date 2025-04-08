@@ -8,6 +8,14 @@ These charts are particularly useful in fields like finance, machine learning, a
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/parallel%20coordinates%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **parallel coordinates charts**.
 
+## Example Parallel Coordinates Chart
+
+![image](https://github.com/user-attachments/assets/7ab8d9af-616a-4eb8-9af1-01ad469dd7cf)
+
+## Example Parallel Coordinates Chart
+
+![image](https://github.com/user-attachments/assets/18a9a514-8c96-41c6-82c4-221b7de4276d)
+
 ## ⚙️ Chart Attributes
 
 Parallel Coordinates charts accept the following chart attributes.
