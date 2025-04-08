@@ -8,6 +8,22 @@ Scatter plots help reveal different types of relationships between variables. A 
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/scatter%20plots.md) repo for many detailed examples of how to use and customize (style) different types of **scatter plots**.
 
+## Example Scatter Plot
+
+![image](https://github.com/user-attachments/assets/86356204-65cc-49ed-893b-07a522a2bc9d)
+
+## Example Scatter Plot
+
+![image](https://github.com/user-attachments/assets/fd023441-8342-446d-a5b5-ecc247c35f9d)
+
+## Example Scatter Plot
+
+![image](https://github.com/user-attachments/assets/d7288f67-75b3-4c12-9b2c-9fb6a620233f)
+
+## Example Scatter Plot
+
+![image](https://github.com/user-attachments/assets/2bc26dfb-ee79-4040-b376-71e851f78dc5)
+
 ## ⚙️ Chart Attributes
 
 Scatter plots accept the following chart attributes.
