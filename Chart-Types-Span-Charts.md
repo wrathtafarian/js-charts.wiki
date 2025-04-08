@@ -11,6 +11,22 @@ Unlike traditional bar charts, span charts emphasize ranges rather than individu
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/span%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **span charts**.
 
+## Example Span Chart
+
+![image](https://github.com/user-attachments/assets/b10617e4-948b-440f-9cbe-55e256176d6d)
+
+## Example Span Chart
+
+![image](https://github.com/user-attachments/assets/c442a817-d5b7-42b9-a726-f4cdfc914d42)
+
+## Example Span Chart
+
+![image](https://github.com/user-attachments/assets/c78d6338-d720-4de2-a097-f8b320b06295)
+
+## Example Span Chart
+
+![image](https://github.com/user-attachments/assets/881f341d-dcad-4f96-8d58-54daef96440b)
+
 ## ⚙️ Chart Attributes
 
 Span charts accept the following chart attributes.
