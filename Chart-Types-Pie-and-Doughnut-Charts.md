@@ -14,6 +14,22 @@ A **pie chart** is a full circle divided into slices, where each slice represent
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/pie%20and%20doughnut%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **pie & doughnut charts**.
 
+## Example Stacked Doughnut Chart
+
+![image](https://github.com/user-attachments/assets/b427d9d4-3259-4293-93df-7a5da4c04557)
+
+## Example Pie Chart
+
+![image](https://github.com/user-attachments/assets/c2b188a7-e788-43bd-8d42-8943491d407c)
+
+## Example Pie Chart
+
+![image](https://github.com/user-attachments/assets/08a9d112-ac2a-47d6-afaf-19765c728bc0)
+
+## Example Pie Chart
+
+![image](https://github.com/user-attachments/assets/61142da3-a021-4581-b9da-51461b763e82)
+
 ## ⚙️ Chart Attributes
 
 Pie & doughnut charts accept the following chart attributes.
