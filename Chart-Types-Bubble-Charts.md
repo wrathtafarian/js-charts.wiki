@@ -6,11 +6,11 @@ A **bubble chart** is a variation of a scatter plot where each data point is rep
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/bubble%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **bubble charts**.
 
-## Example Bubble Chart
+## Example Bubble Chart - `default` Style Template
 
 ![image](https://github.com/user-attachments/assets/ec91aba1-a72b-4a10-8c5f-c91f38cc8d66)
 
-## Example Bubble Chart
+## Example Bubble Chart - `darkweb` Style Template
 
 ![image](https://github.com/user-attachments/assets/e97489bc-ca2c-457e-a480-6a5f1559d566)
 
