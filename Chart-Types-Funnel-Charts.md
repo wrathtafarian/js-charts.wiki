@@ -9,6 +9,18 @@ A **funnel chart** is a specialized visualization used to represent stages in a 
 
 Funnel charts are particularly useful for identifying bottlenecks and areas where significant losses occur between stages. For example, in a sales pipeline, a funnel chart can show how many leads move from initial contact to final purchase. While effective for visualizing sequential processes, funnel charts should be used carefully, as they do not display exact proportions and may not be suitable for comparing unrelated categories.
 
+## Example Funnel Chart - `darkweb` Style Template with Customization
+
+![image](https://github.com/user-attachments/assets/f1a9841b-e283-4c2f-bdef-ace091dd7434)
+
+## Example Funnel Chart - `darkweb` Style Template with Customization
+
+![image](https://github.com/user-attachments/assets/c1a8a35f-d44a-45df-8b2b-4f3e9a4aaf17)
+
+## Example Funnel Chart - `default` Style Template
+
+![image](https://github.com/user-attachments/assets/4b265a1b-f75a-4577-a9da-d30b4124c316)
+
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/funnel%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **funnel charts**.
 
 ## ⚙️ Chart Attributes
