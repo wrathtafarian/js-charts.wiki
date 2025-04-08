@@ -10,6 +10,10 @@ By default, a chart's footer area is rendered **15px** tall. To change this, edi
 
 The footer text will be truncated if the text cannot fit into the available space. If the footer text is truncated, an ellipsis (…) will be added to the end of the truncated footer text.
 
+The example pie chart below shows the chart’s footer area within the red rectangle.
+
+![image](https://github.com/user-attachments/assets/2d79bcb6-024a-47df-b4d1-3cf2c9bda4fe)
+
 ## 📚 Table of Contents
 
  - [🔤 js-footer-font-family](#-js-footer-font-family)
