@@ -17,11 +17,8 @@ You should consider including a legend on a chart when the chart includes multip
 
 | No Legend | Side Legend | Bottom Legend |
 |-----------|-------------|---------------|
-| ![image](https://github.com/user-attachments/assets/88d1b150-99d5-41e5-bed4-4b68468d2adf)
-An example pie chart with no legend. | ![image](https://github.com/user-attachments/assets/62bd3b8b-6202-4148-ba0b-6c5b1353a864)
-An example pie chart showing the chart legend area within the red rectangle. | 
-![image](https://github.com/user-attachments/assets/58e6581e-35f3-49dd-a975-143e4115155b)
-An example pie chart showing the chart legend area within the red rectangle. |
+| ![image](https://github.com/user-attachments/assets/88d1b150-99d5-41e5-bed4-4b68468d2adf) An example pie chart with no legend. | ![image](https://github.com/user-attachments/assets/62bd3b8b-6202-4148-ba0b-6c5b1353a864) An example pie chart showing the chart legend area within the red rectangle. | 
+![image](https://github.com/user-attachments/assets/58e6581e-35f3-49dd-a975-143e4115155b) An example pie chart showing the chart legend area within the red rectangle. |
 
 ## 📚 Table of Contents
 
