@@ -15,6 +15,22 @@ These charts are best used for ranking or highlighting differences between value
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/lollipop%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **lollipop charts**.
 
+## Example Lollipop Chart - `default` Style Template
+
+![image](https://github.com/user-attachments/assets/18262d8f-4291-4919-a4b8-7e465180f383)
+
+## Example Lollipop Chart - `default` Style Template with Customization
+
+![image](https://github.com/user-attachments/assets/f041b1e5-68ef-4116-9f61-2abbe68fb453)
+
+## Example Lollipop Chart - `darkweb` Style Template
+
+![image](https://github.com/user-attachments/assets/1cc6b1e6-1b75-4a91-8f84-259e8c49e9e9)
+
+## Example Lollipop Chart - `default` Style Template
+
+![image](https://github.com/user-attachments/assets/33bd60be-44ff-468e-92b7-dbdfbf57810c)
+
 ## ⚙️ Chart Attributes
 
 Lollipop charts accept the following chart attributes.
