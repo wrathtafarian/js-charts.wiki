@@ -2,6 +2,10 @@
 
 The `js-scale-*` style directives are used to customize a chart's scale and scale labels.
 
+The example column chart below shows the chart scales and scale labels within a red rectangle.
+
+![image](https://github.com/user-attachments/assets/01f26c1c-9e0e-4adb-8f66-bf679d86774e)
+
 ## 📚 Table of Contents
  - [🔲 js-scale-border](#-js-scale-border)
  - [🎨 js-scale-text-color](#-js-scale-text-color)
