@@ -4,6 +4,10 @@ The `js-grid-line-*` style directives are used to customize the look of the grid
 
 > ⚠️ Warning: Depending on the **available space** and the **proximity** of the different gridlines on the chart, the browser may not render all gridlines. There is currently an open ticket to resolve this issue.
 
+The example below shows an extract from a stacked column chart. The grid line is shown within a red rectangle on the chart.
+
+![image](https://github.com/user-attachments/assets/01e746be-74f6-498d-93fc-c8550f8b1a1b)
+
 Gridlines are included in certain charts to make it easier for viewers to interpret the data accurately. Grid lines are useful for the following reasons.
 
  - **Reference Points** – Gridlines help users align data points with the axes, making it easier to estimate values.
