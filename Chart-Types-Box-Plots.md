@@ -4,6 +4,14 @@
 
  - **Usage**: 🧵 Pattern 🔍 Comparison ↔️ Distribution 🌡️ Range
 
+## Box Plot
+
+![image](https://github.com/user-attachments/assets/8cd393fe-6ef5-4b73-be17-380a03fe0ce2)
+
+## Box Plot
+
+![image](https://github.com/user-attachments/assets/6e9d1a15-cac2-4931-8c18-09cceb6387ff)
+
 ## ⚙️ Chart Attributes
 
 Box plots accept the following chart attributes.
