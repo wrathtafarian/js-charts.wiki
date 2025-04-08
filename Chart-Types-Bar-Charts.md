@@ -23,27 +23,27 @@
 Bar charts accept the following chart attributes.
 
 [🧱 class](Chart-Attributes#-class)
- | [🗂️ type](Chart-Attributes#-type)
+ | [🗂️ type](Chart-Attributes#%EF%B8%8F-type)
  | [🕒 version](Chart-Attributes#-version)
  | [📋 template](Chart-Attributes#-template)
- | [↔️ width](Chart-Attributes#-width)
- | [↕️ height](Chart-Attributes#-height)
+ | [↔️ width](Chart-Attributes#%EF%B8%8F-width)
+ | [↕️ height](Chart-Attributes#%EF%B8%8F-height)
  | [📄 title](Chart-Attributes#-title)
- | [🔽 sortdata](Chart-Attributes#-sortdata)
  | [📄 ytitle](Chart-Attributes#-ytitle)
  | [📄 xtitle](Chart-Attributes#-xtitle)
  | [📏 scalemin](Chart-Attributes#-scalemin)
  | [📏 scalemax](Chart-Attributes#-scalemax)
  | [🔄 swapaxis](Chart-Attributes#-swapaxis)
+ | [🔽 sortdata](Chart-Attributes#-sortdata)
+ | [🚫 limitdata](Chart-Attributes#-limitdata)
  | [🔲 showborder](Chart-Attributes#-showborder)
- | [🏷️ showlabels](Chart-Attributes#-showlabels)
+ | [🏷️ showlabels](Chart-Attributes#%EF%B8%8F-showlabels)
  | [📘 showlegend](Chart-Attributes#-showlegend)
  | [🎮 showcontrols](Chart-Attributes#-showcontrols)
- | [#️⃣ showgridlines](Chart-Attributes#-showgridlines)
+ | [🗂️ showdatatable](Chart-Attributes#%EF%B8%8F-showdatatable)
+ | [#️⃣ showgridlines](Chart-Attributes#%EF%B8%8F%E2%83%A3-showgridlines)
  | [➖ showzeroline](Chart-Attributes#-showzeroline)
- | [🗂️ showdatatable](Chart-Attributes#-showdatatable)
  | [📲 showwidget](Chart-Attributes#-showwidget)
-
 
 ## 🧱 Input Data
 
