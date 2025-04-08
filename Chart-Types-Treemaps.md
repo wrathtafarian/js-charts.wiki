@@ -8,6 +8,22 @@ Treemaps are particularly useful for showing proportions and relative sizes with
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/treemaps.md) repo for many detailed examples of how to use and customize (style) different types of **treemaps**.
 
+## Example Treemap
+
+![image](https://github.com/user-attachments/assets/49e30272-38b7-4c04-b603-fda4ed18f014)
+
+## Example Treemap
+
+![image](https://github.com/user-attachments/assets/cb7d69ff-7986-4e36-ae15-3ca4c2db1f2a)
+
+## Example Treemap
+
+![image](https://github.com/user-attachments/assets/7dc76595-0093-49da-a686-1b8e26666c9b)
+
+## Example Treemap
+
+![image](https://github.com/user-attachments/assets/bd14d1d8-a716-4aeb-8858-154566dbdb2e)
+
 ## ⚙️ Chart Attributes
 
 Treemaps accept the following chart attributes.
