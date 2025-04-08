@@ -4,6 +4,10 @@ The `js-datatable-*` style directives are used to customize the look of a chart'
 
 The data table on a chart contains the raw data that is visualised in the chart.
 
+The example pie chart below shows the data table on a chart within the red rectangle.
+
+![image](https://github.com/user-attachments/assets/8800d5cb-ee8d-4fbe-866d-5d5add23fc64)
+
 The visibility of the data table is controlled with the `showdatatable` chart attribute. Refer to the [[Chart Attributes]] page for a detailed description of the `showdatatable` attribute.
 
 ```
