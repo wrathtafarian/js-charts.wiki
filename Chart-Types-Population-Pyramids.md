@@ -165,6 +165,6 @@ The example below renders a **population pyramid**, showing **Grass campus - Stu
     <div class="js-footer-text-color">lime</div>
     <div class="js-control-button-text-color">lime</div>
 
-    <div class="js-color-palette">SteelBlue; Orange</div>
+    <div class="js-color-palette">SteelBlue, Orange</div>
 </div>
 ```
