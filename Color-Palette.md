@@ -23,13 +23,13 @@ A **qualitative color palette** is used to represent **categorical data** - wher
 To define a **qualitative color palette**, include the `js-color-palette` style directive inside your chart container.
 
 ```
-<div class="js-color-palette">#ffa500; rgb(62, 88, 121); rgb(33, 53, 85, 0.5); hsl(199, 31%, 55%); hsla(182, 25%, 40%, 0.6); Brown</div>
+<div class="js-color-palette">#ffa500; rgb(62\, 88\, 121); rgb(33\, 53\, 85\, 0.5); hsl(199\, 31%\, 55%); hsla(182\, 25%\, 40%\, 0.6); Brown</div>
 ```
 
 This is the **default palette type**, so there is no need to set the **type** attribute on the style directive container. You can force the chart to parse the container as a **qualitative color palette** though if necessary.
 
 ```
-<div class="js-color-palette" type="qualitative">#ffa500; rgb(62, 88, 121); rgb(33, 53, 85, 0.5); hsl(199, 31%, 55%); hsla(182, 25%, 40%, 0.6); Brown</div>
+<div class="js-color-palette" type="qualitative">#ffa500; rgb(62\, 88\, 121); rgb(33\, 53\, 85\, 0.5); hsl(199\, 31%\, 55%); hsla(182\, 25%\, 40%\, 0.6); Brown</div>
 
 ```
 
@@ -83,18 +83,18 @@ Because each color in a **sequential discrete** palette represents a separate ca
 
 The **color positions** can be defined as **absolute** (e.g. 100 or 12.45) or **relative** (e.g. 12% or 0.1%) values that will be matched to the values or categories in the chart's data sets.
 
-> 💡 Each **position** and **color** in the list is separated using an **exclamation mark** (`!`) character.<br>💡 Each **position-color** group in the list is separated using a **semi-color** (`;`) character.
+> 💡 Each **position** and **color** in the list is separated using an **exclamation mark** (`!`) character.<br>💡 Each **position-color** group in the list is separated using a **comma** (`,`) character. If the color format uses commas (e.g. `hsl(0, 100%, 50%)`) ***remember*** to escape the comma characters in the color (e.g. `hsl(0\, 100%\, 50%)`).
 
 The example below demonstrates how to define a **sequential discrete** palette. The **positions** are defined as **relative** values.
 
 ```
-<div class="js-color-palette" type="sequential discrete">30%!hsl(207, 44%, 70%); 40%!hsl(207, 44%, 60%); 50%!hsl(207, 44%, 50%); 60%!hsl(207, 44%, 40%); 70%!hsl(207, 44%, 30%)</div>
+<div class="js-color-palette" type="sequential discrete">30%!hsl(207\, 44%\, 70%); 40%!hsl(207\, 44%\, 60%); 50%!hsl(207\, 44%\, 50%); 60%!hsl(207\, 44%\, 40%); 70%!hsl(207\, 44%\, 30%)</div>
 ```
 
 The following example demonstrates how to define a **sequential discrete** palette, with **positions** defined as **absolute** values.
 
 ```
-<div class="js-color-palette" type="sequential discrete">hsl(60, 100%, 25%); 0.2!hsl(60, 100%, 25%); 0.4!hsl(60, 100%, 25%); 0.6!hsl(60, 100%, 25%); 0.8!hsl(60, 100%, 25%)</div>
+<div class="js-color-palette" type="sequential discrete">hsl(60\, 100%\, 25%); 0.2!hsl(60\, 100%\, 25%); 0.4!hsl(60\, 100%\, 25%); 0.6!hsl(60\, 100%\, 25%); 0.8!hsl(60\, 100%\, 25%)</div>
 ```
 
 In the above example, you will notice that the first element in the **position-color** list does not contain the **position** element. This means that any value that is **smaller** than the **second** element in the list will be assigned the **first** color in the list.
@@ -127,4 +127,4 @@ Because each color in a **sequential continuous** palette represents a continuou
 
 The **color positions** can be defined as **absolute** (e.g. 100 or 12.45) or **relative** (e.g. 12% or 0.1%) values that will be matched to the values in the chart's data sets.
 
-> 💡 Each **position** and **color** in the list is separated using an **exclamation mark** (`!`) character.<br>💡 Each **position-color** group in the list is separated using a **semi-color** (`;`) character.
+> 💡 Each **position** and **color** in the list is separated using an **exclamation mark** (`!`) character.<br>💡 Each **position-color** group in the list is separated using a **comma** (`,`) character. If the color format uses commas (e.g. `hsl(0, 100%, 50%)`) ***remember*** to escape the comma characters in the color (e.g. `hsl(0\, 100%\, 50%)`).
