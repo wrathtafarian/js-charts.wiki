@@ -124,7 +124,7 @@ The example below renders a **candlestick chart**, showing the **Bitcoin price m
     <div class="js-value-bar-min-width">15px</div>
     <div class="js-value-bar-data-margin">0px</div>
     <div class="js-value-bar-series-margin">0px</div>
-    <div class="js-color-palette">DarkOrange; ForestGreen; Black</div>
+    <div class="js-color-palette">DarkOrange, ForestGreen, Black</div>
 </div>
 ```
 
