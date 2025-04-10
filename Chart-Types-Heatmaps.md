@@ -149,5 +149,5 @@ The example below renders a **heatmap**, showing the **water consumption per reg
 <div class="js-values" title="November">4074.22, 9746.3, 7391.766, 10077.085, 4644.102, 6165.905</div>
 <div class="js-values" title="December">8443.846, 8587.436, 8015.637, 8880.981, 6127.785, 7160.01</div>
 
-<div class="js-color-palette" type="sequential discrete">hsl(200, 100%, 90%); 2000!hsl(200, 100%, 80%); 4000!hsl(200, 100%, 70%); 6000!hsl(200, 100%, 60%); 8000!hsl(200, 100%, 50%); 10000!hsl(200, 100%, 40%)</div>
+<div class="js-color-palette" type="sequential discrete">hsl(200\, 100%\, 90%), 2000!hsl(200\, 100%\, 80%), 4000!hsl(200\, 100%\, 70%), 6000!hsl(200\, 100%\, 60%), 8000!hsl(200\, 100%\, 50%), 10000!hsl(200\, 100%\, 40%)</div>
 ```
