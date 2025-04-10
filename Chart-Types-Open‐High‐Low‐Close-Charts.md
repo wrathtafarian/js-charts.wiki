@@ -129,7 +129,7 @@ The example below renders a **Open-High-Low-Close (OHLC) chart**, showing **Pric
 
     <div class="js-datalabel-text-color">black</div>
     <div class="js-value-line-thickness">8px</div>
-    <div class="js-color-palette">ForestGreen; Crimson</div>
+    <div class="js-color-palette">ForestGreen, Crimson</div>
 </div>
 
 ```
