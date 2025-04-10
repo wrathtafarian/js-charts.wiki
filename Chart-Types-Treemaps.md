@@ -202,7 +202,7 @@ The example below renders a **treemap**, showing **Top importers and exporters b
 
 ```
 <div class="js-chart" type="treemap" title="Top importers and exporters by country - 2022" ytitle="Millions of $" xtitle="Country" jsondata="json-data1" sortdata="no" drawalg="portrait pivot">
-    <div class="js-color-palette" type="sequential discrete">0!hsl(207, 44%, 90%); 10!hsl(207, 44%, 80%); 20!hsl(207, 44%, 70%); 30!hsl(207, 44%, 60%); 40!hsl(207, 44%, 40%); 50!hsl(207, 44%, 40%); 60!hsl(207, 44%, 60%); 70!hsl(207, 44%, 70%); 80!hsl(207, 44%, 80%); 90!hsl(207, 44%, 90%);</div>
+    <div class="js-color-palette" type="sequential discrete">0!hsl(207\, 44%\, 90%), 10!hsl(207\, 44%\, 80%), 20!hsl(207\, 44%\, 70%), 30!hsl(207\, 44%\, 60%), 40!hsl(207\, 44%\, 40%), 50!hsl(207\, 44%\, 40%), 60!hsl(207\, 44%\, 60%), 70!hsl(207\, 44%\, 70%), 80!hsl(207\, 44%\, 80%), 90!hsl(207\, 44%\, 90%);</div>
 
     <div class="js-value-bar-border">0.5px solid #cccccc</div>
     <div class="js-value-bar-data-margin">0px</div>
