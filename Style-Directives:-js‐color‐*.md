@@ -26,8 +26,6 @@ Colors can be expressed in any of supported formats listed below.
 
 Colors in the list must be **separated using a semi-colon (`;`)** character.
 
-> ⚠️ Due to certain color formats using the comma character (`,`) colors in the `js-color-palette` directive list must be **separated using a semi-colon (`;`)** character.
-
 > 💡 Refer to the [[Color]] page for a list of supported color formats.
 
 Colors from the `js-color-palette` directive list are assigned to a chart's data sets (or data values depending on the chart type) in a ***round-robin rotation***.
@@ -35,13 +33,13 @@ Colors from the `js-color-palette` directive list are assigned to a chart's data
 The example below defines a list of colors - each color is defined in a different color format.
 
 ```
-<div class="js-color-palette">#ffa500; rgb(62, 88, 121); rgb(33, 53, 85, 0.5); hsl(199, 31%, 55%); hsla(182, 25%, 40%, 0.6); Brown</div>
+<div class="js-color-palette">#ffa500; rgb(62\, 88\, 121); rgb(33\, 53\, 85\, 0.5); hsl(199\, 31%\, 55%); hsla(182\, 25%\, 40%\, 0.6); Brown</div>
 ```
 
 The following example domonstrates how to **grey out** the third data set (or third data value depending on the chart type) using a light grey (`#dcdcdc`).
 
 ```
-<div class="js-color-palette">hsl(348, 83%, 30%); hsl(348, 83%, 40%); #dcdcdc; hsl(348, 83%, 60%); hsl(348, 83%, 70%)</div>
+<div class="js-color-palette">hsl(348\, 83%\, 30%); hsl(348\, 83%\, 40%); #dcdcdc; hsl(348\, 83%\, 60%); hsl(348\, 83%\, 70%)</div>
 ```
 
 You can also limit the chart to one color as demonstrated below.
