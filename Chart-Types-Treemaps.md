@@ -24,6 +24,17 @@ Treemaps are particularly useful for showing proportions and relative sizes with
 
 ![image](https://github.com/user-attachments/assets/bd14d1d8-a716-4aeb-8858-154566dbdb2e)
 
+## ⚠️ Required Files
+
+**Treemaps** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-mosaic.js | JavaScript source code file containing functions specific to treemaps. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-mosaic.css | Cascading Style Sheet file containing styling specific to treemaps. |
+
 ## ⚙️ Chart Attributes
 
 Treemaps accept the following chart attributes.
