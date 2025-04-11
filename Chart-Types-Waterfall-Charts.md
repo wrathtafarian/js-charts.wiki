@@ -23,6 +23,17 @@ Unlike traditional bar charts, waterfall charts highlight incremental changes ra
 
 ![image](https://github.com/user-attachments/assets/d834bd53-72cb-41cb-b2bc-42d0343d65f7)
 
+## ⚠️ Required Files
+
+**Waterfall Bar Charts** and **Waterfall Column Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-waterfall.js | JavaScript source code file containing functions specific to waterfall charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-waterfall.css | Cascading Style Sheet file containing styling specific to waterfall charts. |
+
 ## ⚙️ Chart Attributes
 
 Waterfall charts accept the following chart attributes.
