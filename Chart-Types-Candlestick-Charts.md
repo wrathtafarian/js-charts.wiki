@@ -16,6 +16,17 @@ Candlestick charts are widely used in technical analysis to identify market tren
 
 ![image](https://github.com/user-attachments/assets/e2f31e6e-c793-4252-ab2b-cb9b4eabc7ff)
 
+## ⚠️ Required Files
+
+**Bar Charts**, **Stacked Bar Charts** and **100% Stacked Bar Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-stock.js | JavaScript source code file containing functions specific for candlestick charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-stock.css | Cascading Style Sheet file containing styling specific to candlestick charts. |
+
 ## ⚙️ Chart Attributes
 
 Candlestick charts accept the following chart attributes.
