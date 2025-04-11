@@ -24,6 +24,17 @@ Heatmaps are particularly useful for spotting outliers, trends, and clusters in 
 
 ![image](https://github.com/user-attachments/assets/4ca692f4-6f08-4c2f-a87b-85a0f8716c4d)
 
+## ⚠️ Required Files
+
+**Heatmaps** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-heatmap.js | JavaScript source code file containing functions specific to heatmaps. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-heatmap.css | Cascading Style Sheet file containing styling specific to heatmaps. |
+
 ## ⚙️ Chart Attributes
 
 Heatmaps accept the following chart attributes.
