@@ -31,6 +31,26 @@ These charts are best used for ranking or highlighting differences between value
 
 ![image](https://github.com/user-attachments/assets/33bd60be-44ff-468e-92b7-dbdfbf57810c)
 
+## ⚠️ Required Files
+
+**Lollipop Bar Charts**, **Stacked Lollipop Bar Charts** and **100% Stacked Lollipop Bar Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-bar.js | JavaScript source code file containing functions specific to lollipop bar charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-bar.css | Cascading Style Sheet file containing styling specific to lollipop bar charts. |
+
+**Lollipop Column Charts**, **Stacked Lollipop Column Charts** and **100% Stacked Lollipop Column Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-column.js | JavaScript source code file containing functions specific to lollipop column charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-column.css | Cascading Style Sheet file containing styling specific to lollipop column charts. |
+
 ## ⚙️ Chart Attributes
 
 Lollipop charts accept the following chart attributes.
