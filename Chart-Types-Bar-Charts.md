@@ -18,6 +18,17 @@
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/bar%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **bar charts**.
 
+## Required Files
+
+**Bar Charts**, **Stacked Bar Charts** and **100% Stacked Bar Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-bar.js | JavaScript source code file containing functions specific for bar charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-bar.css | Cascading Style Sheet file containing styling specific to bar charts. |
+
 ## ⚙️ Chart Attributes
 
 Bar charts accept the following chart attributes.
