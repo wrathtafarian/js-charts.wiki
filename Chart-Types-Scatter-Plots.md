@@ -24,6 +24,17 @@ Scatter plots help reveal different types of relationships between variables. A 
 
 ![image](https://github.com/user-attachments/assets/2bc26dfb-ee79-4040-b376-71e851f78dc5)
 
+## ⚠️ Required Files
+
+**Scatter Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-scatter.js | JavaScript source code file containing functions specific to scatter charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-scatter.css | Cascading Style Sheet file containing styling specific to scatter charts. |
+
 ## ⚙️ Chart Attributes
 
 Scatter plots accept the following chart attributes.
