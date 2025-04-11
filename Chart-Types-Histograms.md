@@ -16,6 +16,17 @@ Histograms are particularly effective for visualizing large datasets, as they pr
 
 ![image](https://github.com/user-attachments/assets/f210f7a3-5330-4bf4-9c49-399482cef61c)
 
+## ⚠️ Required Files
+
+**Histograms** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-histogram.js | JavaScript source code file containing functions specific to histograms. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-histogram.css | Cascading Style Sheet file containing styling specific to histograms. |
+
 ## ⚙️ Chart Attributes
 
 Histograms accept the following chart attributes.
