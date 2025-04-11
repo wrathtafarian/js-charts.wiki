@@ -27,6 +27,17 @@ A **Marimekko chart**, (or **Mekko chart**), is a type of data visualization tha
 
 ![image](https://github.com/user-attachments/assets/8f9523df-3cf7-4326-9987-172788bc288e)
 
+## ⚠️ Required Files
+
+**Mekko Charts** and **Stacked Mekko Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-mosaic.js | JavaScript source code file containing functions specific to mekko charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-mosaic.css | Cascading Style Sheet file containing styling specific to mekko charts. |
+
 ## ⚙️ Chart Attributes
 
 Mekko charts accept the following chart attributes.
