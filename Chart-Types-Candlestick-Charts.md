@@ -18,7 +18,7 @@ Candlestick charts are widely used in technical analysis to identify market tren
 
 ## ⚠️ Required Files
 
-**Bar Charts**, **Stacked Bar Charts** and **100% Stacked Bar Charts** require the following files to render correctly.
+**Candlestick Charts** require the following files to render correctly.
 
 | Filename | Purpose |
 |----------|---------|
