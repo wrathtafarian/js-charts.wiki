@@ -30,6 +30,17 @@ A **pie chart** is a full circle divided into slices, where each slice represent
 
 ![image](https://github.com/user-attachments/assets/61142da3-a021-4581-b9da-51461b763e82)
 
+## ⚠️ Required Files
+
+**Pie Charts**, **Doughnut Charts** and **Stacked Doughnut Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-pie.js | JavaScript source code file containing functions specific to pie and doughnut charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-pie.css | Cascading Style Sheet file containing styling specific to pie and doughnut charts. |
+
 ## ⚙️ Chart Attributes
 
 Pie & doughnut charts accept the following chart attributes.
