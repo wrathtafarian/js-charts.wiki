@@ -24,6 +24,17 @@ Line charts are commonly used in various fields, such as finance, economics, and
 
 ![image](https://github.com/user-attachments/assets/1bcc5a69-b6cc-4074-9c54-bafcb35e460d)
 
+## ⚠️ Required Files
+
+**Line Charts**, **Stacked Line Charts** and **100% Stacked Line Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-line.js | JavaScript source code file containing functions specific to line charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-line.css | Cascading Style Sheet file containing styling specific to line charts. |
+
 ## ⚙️ Chart Attributes
 
 Line charts accept the following chart attributes.
