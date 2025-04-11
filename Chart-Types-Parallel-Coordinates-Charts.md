@@ -16,6 +16,17 @@ These charts are particularly useful in fields like finance, machine learning, a
 
 ![image](https://github.com/user-attachments/assets/18a9a514-8c96-41c6-82c4-221b7de4276d)
 
+## ⚠️ Required Files
+
+**Parallel Coordinates Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-parallel.js | JavaScript source code file containing functions specific to parallel coordinates charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-parallel.css | Cascading Style Sheet file containing styling specific to parallel coordinates charts. |
+
 ## ⚙️ Chart Attributes
 
 Parallel Coordinates charts accept the following chart attributes.
