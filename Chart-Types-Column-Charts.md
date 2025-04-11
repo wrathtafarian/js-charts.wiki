@@ -23,6 +23,17 @@ A **column chart** is a type of bar chart that displays data using vertical bars
 
 ![image](https://github.com/user-attachments/assets/011ab80c-b9ca-4302-9bd0-4023058a5c4d)
 
+## ⚠️ Required Files
+
+**Column Charts**, **Stacked Column Charts** and **100% Stacked Column Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-column.js | JavaScript source code file containing functions specific to column charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-column.css | Cascading Style Sheet file containing styling specific to column charts. |
+
 ## ⚙️ Chart Attributes
 
 Column charts accept the following chart attributes.
