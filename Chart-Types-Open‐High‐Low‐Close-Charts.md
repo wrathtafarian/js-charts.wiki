@@ -23,6 +23,17 @@ OHLC charts are widely used in technical analysis to identify market trends, vol
 
 ![image](https://github.com/user-attachments/assets/e14bc640-fdc8-4aa5-a3dc-79490c51d2dc)
 
+## ⚠️ Required Files
+
+**Open-High-Low-Close (OHLC) Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-stock.js | JavaScript source code file containing functions specific to OHLC charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-stock.css | Cascading Style Sheet file containing styling specific to OHLC charts. |
+
 ## ⚙️ Chart Attributes
 
 OHLC charts accept the following chart attributes.
