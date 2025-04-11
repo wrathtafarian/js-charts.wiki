@@ -16,7 +16,7 @@ A **bubble chart** is a variation of a scatter plot where each data point is rep
 
 ## ⚠️ Required Files
 
-**Bar Charts**, **Stacked Bar Charts** and **100% Stacked Bar Charts** require the following files to render correctly.
+**Bubble Charts** (or **Bubble Plots**) require the following files to render correctly.
 
 | Filename | Purpose |
 |----------|---------|
