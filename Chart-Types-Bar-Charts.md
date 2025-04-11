@@ -18,7 +18,7 @@
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/bar%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **bar charts**.
 
-## Required Files
+## ⚠️ Required Files
 
 **Bar Charts**, **Stacked Bar Charts** and **100% Stacked Bar Charts** require the following files to render correctly.
 
