@@ -16,6 +16,17 @@
 
 ![image](https://github.com/user-attachments/assets/6e9d1a15-cac2-4931-8c18-09cceb6387ff)
 
+## ⚠️ Required Files
+
+**Bar Charts**, **Stacked Bar Charts** and **100% Stacked Bar Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-boxplot.js | JavaScript source code file containing functions specific for box plots (or box-and-whisker charts). |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-boxplot.css | Cascading Style Sheet file containing styling specific to box plots (or box-and-whisker charts). |
+
 ## ⚙️ Chart Attributes
 
 Box plots accept the following chart attributes.
