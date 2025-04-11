@@ -14,6 +14,17 @@ A **bubble chart** is a variation of a scatter plot where each data point is rep
 
 ![image](https://github.com/user-attachments/assets/e97489bc-ca2c-457e-a480-6a5f1559d566)
 
+## ⚠️ Required Files
+
+**Bar Charts**, **Stacked Bar Charts** and **100% Stacked Bar Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-scatter.js | JavaScript source code file containing functions specific for bubble charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-scatter.css | Cascading Style Sheet file containing styling specific to bubble charts. |
+
 ## ⚙️ Chart Attributes
 
 Bubble charts accept the following chart attributes.
