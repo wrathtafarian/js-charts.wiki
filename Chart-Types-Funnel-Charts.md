@@ -23,6 +23,17 @@ Funnel charts are particularly useful for identifying bottlenecks and areas wher
 
 > 💡 See the [js-chart-examples](https://github.com/wrathtafarian/js-chart-examples/charts/funnel%20charts.md) repo for many detailed examples of how to use and customize (style) different types of **funnel charts**.
 
+## ⚠️ Required Files
+
+**Funnel Bar Charts** and **Funnel Column Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-funnel.js | JavaScript source code file containing functions specific to funnel charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-funnel.css | Cascading Style Sheet file containing styling specific to funnel charts. |
+
 ## ⚙️ Chart Attributes
 
 Funnel charts accept the following chart attributes.
