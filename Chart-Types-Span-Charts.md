@@ -27,6 +27,17 @@ Unlike traditional bar charts, span charts emphasize ranges rather than individu
 
 ![image](https://github.com/user-attachments/assets/881f341d-dcad-4f96-8d58-54daef96440b)
 
+## ⚠️ Required Files
+
+**Span Bar Charts** and **Span Column Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-span.js | JavaScript source code file containing functions specific to span charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-span.css | Cascading Style Sheet file containing styling specific to span charts. |
+
 ## ⚙️ Chart Attributes
 
 Span charts accept the following chart attributes.
