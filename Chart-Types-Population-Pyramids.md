@@ -24,6 +24,17 @@ Population pyramids are useful for understanding population structure and predic
 
 ![image](https://github.com/user-attachments/assets/31c7c7b7-c300-47ee-b020-d51c4a86234c)
 
+## ⚠️ Required Files
+
+**Population Pyramid Charts** require the following files to render correctly.
+
+| Filename | Purpose |
+|----------|---------|
+| js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| js/js-chart-pyramid.js | JavaScript source code file containing functions specific to population pyramid charts. |
+| css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| css/js-chart-pyramid.css | Cascading Style Sheet file containing styling specific to population pyramid charts. |
+
 ## ⚙️ Chart Attributes
 
 Population pyramids accept the following chart attributes.
