@@ -10,7 +10,7 @@ The options menu is divided into the following area:
 
 The example below shows the chart options menu.
 
-![image](https://github.com/user-attachments/assets/65ae39ab-d27d-40fe-9b17-89d5bffd4395)
+![Settings Menu](https://github.com/user-attachments/assets/7cb76c26-446c-4fac-bf8a-779084d3b5fc)
 
 ## 📚 Table of Contents
  - [Options Menu Title Area](#options-menu-title-area)
