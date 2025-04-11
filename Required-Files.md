@@ -4,7 +4,7 @@ This page details the files that are required for each chart type to render corr
 
 | Chart Group | Chart Types | Required Files |
 |-------------|-------------|----------------|
-| [[Bar Charts|Chart Types Bar Charts]] | - **Bar Chart**<br>- **Stacked Bar Chart**<br>-**100% Stacked Bar Chart** | `js/js-chart-common.js`<br>`js/js-chart-bar.js`<br>`css/js-chart-common.css`<br>`css/js-chart-bar.css` |
+| (Bar Charts)[[Chart Types Bar Charts]] | - **Bar Chart**<br>- **Stacked Bar Chart**<br>-**100% Stacked Bar Chart** | `js/js-chart-common.js`<br>`js/js-chart-bar.js`<br>`css/js-chart-common.css`<br>`css/js-chart-bar.css` |
 | Box Plots         | - **Box Plot** | `js/js-chart-common.js`<br>`js/js-chart-boxplot.js`<br>`css/js-chart-common.css`<br>`css/js-chart-boxplot.css` |
 | Scatter Plots      | - **Scatter Chart**<br>- **Bubble Chart** | `js/js-chart-common.js`<br>`js/js-chart-scatter.js`<br>`css/js-chart-common.css`<br>`css/js-chart-scatter.css` |
 | Stock Plots       | - **Candlestick Chart**<br>- **Open-High-Low-Close (OHLC) Charts** | `js/js-chart-common.js`<br>`js/js-chart-stock.js`<br>`css/js-chart-common.css`<br>`css/js-chart-stock.css` |
