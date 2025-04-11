@@ -22,6 +22,9 @@ Welcome to the official wiki for the **js-charts** project! This space contains 
 - 🧪 [[Testing & Debugging]]  
   Learn how to test, troubleshoot, and debug issues.
 
+- 📄 [[Required Files]]  
+  What files are required by each chart?
+
 - 🗂️ [[Chart Types]]  
   See all of the different charts supported by **js-charts**.
 
