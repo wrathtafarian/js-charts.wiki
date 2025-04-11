@@ -18,7 +18,7 @@
 
 ## ⚠️ Required Files
 
-**Bar Charts**, **Stacked Bar Charts** and **100% Stacked Bar Charts** require the following files to render correctly.
+**Box Plots** (or **box-and-whisker plots**) require the following files to render correctly.
 
 | Filename | Purpose |
 |----------|---------|
