@@ -6,13 +6,13 @@ All files are available from the following locations.
 
 ## Javascript files
 
- - Latest release: `https://js-charts.com/latest/js/`
- - Development release: `https://js-charts.com/development/js/`
+ - Latest release: `https://js-charts.com/latest/js/` for example `https://js-charts.com/latest/js/js-chart-common.min.js`.
+ - Development release: `https://js-charts.com/development/js/` for example `https://js-charts.com/development/js/js-chart-common.js`.
 
 ## Cascading Style Sheet files
 
- - Latest release: `https://js-charts.com/latest/css/`
- - Development release: `https://js-charts.com/development/css/`
+ - Latest release: `https://js-charts.com/latest/css/` for example `https://js-charts.com/latest/css/js-chart-common.min.css`.
+ - Development release: `https://js-charts.com/development/css/` for example `https://js-charts.com/development/css/js-chart-common.js`.
 
 | Chart Group | Chart Types | Required Files |
 |-------------|-------------|----------------|
