@@ -24,14 +24,14 @@
 
 | Release | Filename | Purpose |
 |---------|----------|---------|
-| Stable | js/js-chart-common.min.js | JavaScript source code file containing config and common functions. |
-| Stable | js/js-chart-bar.min.js | JavaScript source code file containing functions specific for bar charts. |
-| Stable | css/js-chart-common.min.css | Cascading Style Sheet file containing common styling. |
-| Stable | css/js-chart-bar.min.css | Cascading Style Sheet file containing styling specific to bar charts. |
-| Development | js/js-chart-common.js | JavaScript source code file containing config and common functions. |
-| Development | js/js-chart-bar.js | JavaScript source code file containing functions specific for bar charts. |
-| Development | css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
-| Development | css/js-chart-bar.css | Cascading Style Sheet file containing styling specific to bar charts. |
+| Latest | /latest/js-chart-common.min.js | JavaScript source code file containing config and common functions. |
+| Latest | /latestjs/js-chart-bar.min.js | JavaScript source code file containing functions specific for bar charts. |
+| Latest | /latestcss/js-chart-common.min.css | Cascading Style Sheet file containing common styling. |
+| Latest | /latestcss/js-chart-bar.min.css | Cascading Style Sheet file containing styling specific to bar charts. |
+| Development | /development/js/js-chart-common.js | JavaScript source code file containing config and common functions. |
+| Development | /development/js/js-chart-bar.js | JavaScript source code file containing functions specific for bar charts. |
+| Development | /development/css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
+| Development | /development/css/js-chart-bar.css | Cascading Style Sheet file containing styling specific to bar charts. |
 
 ## ⚙️ Chart Attributes
 
