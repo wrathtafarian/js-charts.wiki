@@ -13,6 +13,7 @@ This roadmap outlines the planned direction for **js-charts** — including feat
 | First public version of **js-charts** goes public | ✅ Completed | 🎉 The first public version of **js-charts** is live! |
 | First issue created | ✅ Completed | GitHub issues are open to receive issues, contributions, fork requests, etc. |
 | Wiki documentation | ✅ Completed | Includes Installation, FAQ, and more |
+| 🧰 Redesign of chart options menu | ✅ Completed | New look and functionality (smaller control buttons and sleek interface). |
 
 ---
 
@@ -28,7 +29,6 @@ This roadmap outlines the planned direction for **js-charts** — including feat
 
 | Feature | Priority | Notes |
 |---------|----------|-------|
-| 🧰 Redesign of chart options menu | 🧠 Scheduled  | New look and functionality (smaller control buttons and sleek interface). |
 | 🗜️ Minify files | 🧠 Scheduled | Source files to be minified to reduce download size. |
 | Export results to CSV/JSON/XML | 🧠 Scheduled | Useful for data analysis & sharing |
 
