@@ -22,16 +22,12 @@
 
 **Bar Charts**, **Stacked Bar Charts** and **100% Stacked Bar Charts** require the following files to render correctly.
 
-| Release | Filename | Purpose |
-|---------|----------|---------|
-| Latest | /latest/js-chart-common.min.js | JavaScript source code file containing config and common functions. |
-| Latest | /latestjs/js-chart-bar.min.js | JavaScript source code file containing functions specific for bar charts. |
-| Latest | /latestcss/js-chart-common.min.css | Cascading Style Sheet file containing common styling. |
-| Latest | /latestcss/js-chart-bar.min.css | Cascading Style Sheet file containing styling specific to bar charts. |
-| Development | /development/js/js-chart-common.js | JavaScript source code file containing config and common functions. |
-| Development | /development/js/js-chart-bar.js | JavaScript source code file containing functions specific for bar charts. |
-| Development | /development/css/js-chart-common.css | Cascading Style Sheet file containing common styling. |
-| Development | /development/css/js-chart-bar.css | Cascading Style Sheet file containing styling specific to bar charts. |
+| Filename | Purpose |
+|----------|---------|
+| https://js-charts.com/latest/js/js-chart-common.min.js | JavaScript source code file containing config and common functions. |
+| https://js-charts.com/latest/js/js-chart-bar.min.js | JavaScript source code file containing functions specific for bar charts. |
+| https://js-charts.com/latest/css/js-chart-common.min.css | Cascading Style Sheet file containing common styling. |
+| https://js-charts.com/latest/css/js-chart-bar.min.css | Cascading Style Sheet file containing styling specific to bar charts. |
 
 ## ⚙️ Chart Attributes
 
